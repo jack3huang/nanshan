@@ -1,0 +1,346 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact – Nanshan Dairy</title>
+<meta name="description" content="Get in touch with Nanshan Dairy. Alpine pasture milk, yogurt and cheese from Hunan. Order, visit or ask us anything.">
+<link rel="canonical" href="https://www.nanshandairy.com/contact.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Contact – Nanshan Dairy">
+<meta property="og:description" content="Get in touch with Nanshan Dairy. Alpine pasture milk, yogurt and cheese from Hunan.">
+<meta property="og:url" content="https://www.nanshandairy.com/contact.html">
+<meta property="og:image" content="https://loremflickr.com/1200/630/dairy,contact">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&amp;family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#FBF7EE;
+    --cream-deep:#F3EBDB;
+    --milk:#FFFFFF;
+    --pine:#22402E;
+    --pine-deep:#16291E;
+    --ink:#1C241D;
+    --moss:#5C7058;
+    --butter:#D9A441;
+    --line:#E4DCC9;
+    --serif:'Young Serif', 'Songti SC', serif;
+    --sans:'Schibsted Grotesk', 'PingFang SC', sans-serif;
+    --radius:18px;
+    --maxw:1180px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:var(--sans);
+    background:var(--cream);
+    color:var(--ink);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{display:block;max-width:100%;}
+  a{color:inherit;text-decoration:none;}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px;}
+  .eyebrow{
+    display:inline-block;
+    font-size:13px;
+    font-weight:600;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--moss);
+    margin-bottom:16px;
+  }
+  h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-0.01em;text-wrap:balance;}
+  h1{font-size:clamp(36px,4.8vw,56px);line-height:1.08;color:var(--ink);}
+  h2{font-size:clamp(30px,4vw,44px);line-height:1.15;color:var(--ink);}
+  .section-head{max-width:640px;margin-bottom:56px;}
+  .section-head p{margin-top:14px;font-size:17px;color:#4C564B;text-wrap:pretty;}
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;
+    font-weight:600;font-size:15px;
+    padding:13px 26px;border-radius:999px;
+    transition:transform .18s ease, box-shadow .18s ease, background .18s ease;
+    cursor:pointer;border:none;
+  }
+  .btn-primary{background:var(--pine);color:var(--cream);}
+  .btn-primary:hover{background:var(--pine-deep);transform:translateY(-1px);box-shadow:0 8px 24px rgba(34,64,46,.25);}
+  .btn-ghost{border:1.5px solid var(--pine);color:var(--pine);background:transparent;}
+  .btn-ghost:hover{background:rgba(34,64,46,.06);transform:translateY(-1px);}
+  .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease;}
+  .reveal.in{opacity:1;transform:none;}
+  @media (prefers-reduced-motion: reduce){
+    .reveal{opacity:1;transform:none;transition:none;}
+    html{scroll-behavior:auto;}
+  }
+
+  /* header */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(251,247,238,.88);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{
+    display:flex;align-items:center;justify-content:space-between;
+    gap:24px;height:72px;
+  }
+  .brand{display:flex;align-items:baseline;gap:10px;}
+  .brand-name{font-family:var(--serif);font-size:22px;color:var(--pine);}
+  .brand-cn{font-size:13px;color:var(--moss);letter-spacing:0.2em;}
+  .nav-links{display:flex;align-items:center;gap:34px;list-style:none;}
+  .nav-links a{font-size:15px;font-weight:500;color:#3A453B;transition:color .15s ease;}
+  .nav-links a:hover{color:var(--pine);}
+  .nav-cta{display:flex;align-items:center;gap:14px;}
+  .nav .btn{padding:10px 22px;font-size:14px;}
+  .menu-toggle{display:none;background:none;border:none;font-size:26px;color:var(--pine);cursor:pointer;line-height:1;}
+  @media (max-width:860px){
+    .menu-toggle{display:block;}
+    .nav-links{
+      position:absolute;top:72px;left:0;right:0;
+      flex-direction:column;align-items:flex-start;gap:0;
+      background:var(--cream);border-bottom:1px solid var(--line);
+      display:none;padding:8px 24px 20px;
+    }
+    .nav-links.open{display:flex;}
+    .nav-links li{width:100%;}
+    .nav-links a{display:block;padding:12px 0;font-size:17px;}
+  }
+
+  /* contact hero */
+  #contact-hero{padding:72px 0 64px;}
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start;}
+  .contact-info{display:flex;flex-direction:column;gap:28px;}
+  .contact-item{display:flex;flex-direction:column;gap:4px;}
+  .contact-item .label{font-size:13px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:var(--moss);}
+  .contact-item .value{font-size:17px;color:var(--ink);}
+  .contact-item .value a{color:var(--pine);font-weight:500;}
+  .contact-item .value a:hover{text-decoration:underline;}
+  .contact-note{margin-top:12px;font-size:15px;color:#4C564B;border-left:3px solid var(--butter);padding-left:16px;text-wrap:pretty;}
+  .contact-map{background:var(--cream-deep);border:1px solid var(--line);border-radius:var(--radius);padding:20px;min-height:200px;display:flex;align-items:center;justify-content:center;color:var(--moss);font-size:15px;}
+  @media (max-width:860px){.contact-grid{grid-template-columns:1fr;gap:40px;}}
+
+  /* form */
+  .form-section{padding:0 0 96px;}
+  .form-card{background:var(--milk);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(28px,4vw,48px);max-width:720px;margin:0 auto;}
+  .form-card h2{margin-bottom:8px;}
+  .form-card .section-head{margin-bottom:32px;}
+  .form{display:flex;flex-direction:column;gap:22px;}
+  .form-row{display:flex;flex-direction:column;gap:6px;}
+  .form-row label{font-size:14px;font-weight:600;color:var(--ink);}
+  .form-row input,.form-row textarea,.form-row select{
+    font-family:var(--sans);font-size:15px;padding:12px 16px;
+    border:1px solid var(--line);border-radius:12px;
+    background:var(--cream);color:var(--ink);
+    transition:border-color .15s ease, box-shadow .15s ease;
+    outline:none;
+  }
+  .form-row input:focus,.form-row textarea:focus,.form-row select:focus{border-color:var(--pine);box-shadow:0 0 0 3px rgba(34,64,46,.12);}
+  .form-row textarea{resize:vertical;min-height:110px;}
+  .form-row .hint{font-size:13px;color:var(--moss);margin-top:2px;}
+  .form .btn{align-self:flex-start;margin-top:6px;}
+  @media (max-width:560px){.form .btn{width:100%;justify-content:center;}}
+
+  /* faq section – accordion style */
+  #faq{padding:0 0 96px;}
+  .faq-accordion{max-width:800px;margin:0 auto;display:flex;flex-direction:column;gap:12px;}
+  .faq-item{background:var(--milk);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:box-shadow .15s ease;}
+  .faq-item summary{list-style:none;display:flex;justify-content:space-between;align-items:center;padding:18px 24px;cursor:pointer;font-weight:600;font-size:16px;color:var(--ink);gap:16px;}
+  .faq-item summary::-webkit-details-marker{display:none;}
+  .faq-item summary::after{content:'+';font-size:22px;font-weight:400;color:var(--moss);transition:transform .2s ease;line-height:1;}
+  .faq-item[open] summary::after{content:'−';transform:rotate(180deg);}
+  .faq-item .answer{padding:0 24px 20px;font-size:15px;color:#4C564B;line-height:1.65;text-wrap:pretty;}
+  .faq-item[open]{box-shadow:0 4px 16px rgba(28,36,29,.06);}
+
+  /* footer */
+  footer{background:var(--pine-deep);color:#C9D4C4;padding:72px 0 36px;}
+  .foot-grid{
+    display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;
+    gap:44px 32px;padding-bottom:52px;
+    border-bottom:1px solid rgba(251,247,238,.14);
+  }
+  .foot-brand .brand-name{color:var(--cream);font-size:24px;}
+  .foot-brand p{margin-top:14px;font-size:14.5px;max-width:300px;color:#9DAD97;text-wrap:pretty;}
+  .foot-col h4{
+    font-size:13px;font-weight:700;letter-spacing:0.12em;
+    text-transform:uppercase;color:#8FA089;margin-bottom:18px;
+  }
+  .foot-col ul{list-style:none;display:flex;flex-direction:column;gap:11px;}
+  .foot-col a{font-size:14.5px;color:#C9D4C4;transition:color .15s ease;}
+  .foot-col a:hover{color:var(--cream);}
+  .foot-col li{font-size:14.5px;}
+  .foot-bottom{
+    display:flex;justify-content:space-between;align-items:center;
+    gap:16px;flex-wrap:wrap;padding-top:30px;
+    font-size:13px;color:#8FA089;
+  }
+  @media (max-width:860px){.foot-grid{grid-template-columns:1fr 1fr;}}
+  @media (max-width:560px){.foot-grid{grid-template-columns:1fr;}}
+</style>
+<script src="data/site-data.js"></script><style id="ftr-safe">footer{background:#0a0e1a}footer,footer a,footer p,footer li,footer span,footer h1,footer h2,footer h3,footer h4,footer small{color:#e8eef8}footer a:hover{color:#fff}</style></head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html" aria-label="Nanshan Dairy home">
+      <span class="brand-name" data-bind-text="site/name">Nanshan Dairy</span>
+      <span class="brand-cn">南山奶</span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a class="btn btn-primary" href="contact.html">Order Now</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </div>
+</header><nav class="crumbs" data-breadcrumb="" style="max-width:1200px;margin:0 auto;padding:14px 24px;font-size:13px;opacity:.85"></nav>
+
+<section id="contact-hero">
+  <div class="wrap">
+    <span class="eyebrow">Get in touch</span>
+    <h1>We'd love to hear from you</h1>
+    <div class="contact-grid" style="margin-top:44px;">
+      <div class="contact-info">
+        <div class="contact-item">
+          <span class="label">Email</span>
+          <span class="value"><a href="mailto:hello@nanshandairy.com" data-bind="site/contact/email">hello@nanshandairy.com</a></span>
+        </div>
+        <div class="contact-item">
+          <span class="label">Phone</span>
+          <span class="value"><a href="tel:+864008881956" data-bind="site/contact/phone">+86 400-888-1956</a></span>
+        </div>
+        <div class="contact-item">
+          <span class="label">Address</span>
+          <span class="value" data-bind="site/contact/address">Nanshan Pasture, Chengbu Miao Autonomous County, Hunan</span>
+        </div>
+        <div class="contact-item">
+          <span class="label">Farm visits</span>
+          <span class="value">By appointment only — we welcome small groups</span>
+        </div>
+        <div class="contact-note">
+          We typically respond within 4 hours during business days. For urgent orders, please call.
+        </div>
+      </div>
+      <div class="contact-map">
+        <span>📍 Nanshan Pasture · Chengbu · Hunan<br><span style="font-size:14px;color:var(--moss);">Alpine meadow, 1,800m elevation</span></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="form-section">
+  <div class="wrap">
+    <div class="form-card">
+      <h2>Send us a message</h2>
+      <div class="section-head"><p>Ask about wholesale, farm tours, or just say hello. We read every note.</p></div>
+      <form class="form">
+        <div class="form-row">
+          <label for="name">Your name</label>
+          <input type="text" id="name" name="name" placeholder="e.g. Li Wei" required="">
+        </div>
+        <div class="form-row">
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required="">
+        </div>
+        <div class="form-row">
+          <label for="phone">Phone (optional)</label>
+          <input type="tel" id="phone" name="phone" placeholder="+86 138 xxxx xxxx">
+        </div>
+        <div class="form-row">
+          <label for="subject">Subject</label>
+          <select id="subject" name="subject">
+            <option value="">Select a topic</option>
+            <option value="order">Order inquiry</option>
+            <option value="wholesale">Wholesale / partnership</option>
+            <option value="visit">Farm visit</option>
+            <option value="feedback">Feedback</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell us more…" required=""></textarea>
+        </div>
+        <button class="btn btn-primary" type="submit">Send message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head" style="margin-bottom:40px;">
+      <span class="eyebrow">FAQ</span>
+      <h2>Quick answers</h2>
+      <p>Delivery, returns, and everything you need to know before ordering.</p>
+    </div>
+    <div class="faq-accordion" data-list="faq" data-cols="cols-1">
+      <!-- runtime renders <details class="faq-item"><summary>…</summary><div class="answer">…</div></details> -->
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <span class="brand-name">Nanshan Dairy</span>
+        <p>Alpine pasture dairy from the Nanshan highlands of Hunan — one grass-fed herd, fresh to your door since 1956.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Products</h4>
+        <ul>
+          <li><a href="products/fresh-whole-milk.html">Fresh Whole Milk</a></li>
+          <li><a href="products/pure-set-yogurt.html">Pure Set Yogurt</a></li>
+          <li><a href="products/alpine-cheddar.html">Alpine Cheddar</a></li>
+          <li><a href="products/grass-fed-butter.html">Grass-Fed Butter</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:0745-5555555">0745-5555555</a></li>
+          <li><a href="#">hello@nanshandairy.com</a></li>
+          <li>Nanshan Pasture Industrial Park, Huaihua, Hunan, China</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Nanshan Dairy 南山奶. All rights reserved.</span>
+      <span>Fresh from 1,760 m above sea level.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/app.js" defer=""></script>
+<script>
+  (function(){
+    // mobile toggle
+    const toggle = document.getElementById('menuToggle');
+    const links = document.getElementById('navLinks');
+    if(toggle && links){
+      toggle.addEventListener('click', function(e){
+        e.stopPropagation();
+        links.classList.toggle('open');
+      });
+      document.addEventListener('click', function(e){
+        if(!links.contains(e.target) && e.target !== toggle){
+          links.classList.remove('open');
+        }
+      });
+    }
+  })();
+</script>
+
+</body></html>

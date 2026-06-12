@@ -1,0 +1,1715 @@
+{
+  "site": {
+    "name": "Nanshan Dairy",
+    "tagline": "Milk the way the mountains make it.",
+    "description": "Pure, single-herd dairy from the Nanshan highlands since 1956. Fresh whole milk, set yogurt, cheddar, butter, and UHT milk — traceable to the cow, delivered with 24-hour cold chain.",
+    "contact": {
+      "email": "hello@nanshandairy.com",
+      "phone": "+86 400-888-1956",
+      "address": "Nanshan Pasture, Chengbu Miao Autonomous County, Hunan, China",
+      "hours": "Mon–Sat 8:00–18:00 CST"
+    },
+    "social": [
+      {
+        "label": "WeChat",
+        "href": "https://weixin.qq.com/nanshandairy"
+      },
+      {
+        "label": "Instagram",
+        "href": "https://instagram.com/nanshandairy"
+      },
+      {
+        "label": "Xiaohongshu",
+        "href": "https://xiaohongshu.com/nanshandairy"
+      }
+    ],
+    "seo": {
+      "titleTemplate": "%s | Nanshan Dairy",
+      "defaultDescription": "Discover Nanshan Dairy: grass-fed, single-herd milk from the Nanshan highlands. Fresh whole milk, set yogurt, cheddar & butter delivered with 24-hour cold chain.",
+      "keywords": "Nanshan Dairy, alpine milk, fresh whole milk, set yogurt, grass-fed butter, cheddar, UHT milk, high-calcium kids milk, dairy delivery"
+    },
+    "lang": "en"
+  },
+  "nav": [
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Products",
+      "href": "products.html"
+    },
+    {
+      "label": "Our Story",
+      "href": "about.html"
+    },
+    {
+      "label": "Contact",
+      "href": "contact.html"
+    }
+  ],
+  "collections": {
+    "categories": [
+      {
+        "id": "c1",
+        "name": "Fresh Dairy",
+        "slug": "fresh-dairy",
+        "desc": "Low-temperature pasteurized milk and set yogurt, bottled the same day the herd is milked.",
+        "imageKeyword": "milk,bottle,fresh",
+        "collection": "products",
+        "image": "https://loremflickr.com/800/500/milk,bottle,fresh"
+      },
+      {
+        "id": "c2",
+        "name": "Ambient Dairy",
+        "slug": "ambient-dairy",
+        "desc": "UHT whole milk and high-calcium cartons that keep alpine flavor pantry-ready for months.",
+        "imageKeyword": "milk,carton,shelf",
+        "collection": "products",
+        "image": "https://loremflickr.com/800/500/milk,carton,shelf"
+      },
+      {
+        "id": "c3",
+        "name": "Cheese & More",
+        "slug": "cheese-more",
+        "desc": "Small-batch cheddar and slow-churned butter, aged and crafted at the foot of the pasture.",
+        "imageKeyword": "cheese,dairy,butter",
+        "collection": "products",
+        "image": "https://loremflickr.com/800/500/cheese,dairy,butter"
+      }
+    ],
+    "products": [
+      {
+        "id": "p1",
+        "name": "Fresh Whole Milk 950 ml",
+        "slug": "fresh-whole-milk",
+        "categoryId": "c1",
+        "price": "¥16.8",
+        "summary": "Low-temperature pasteurized within 24 hours of milking. Naturally creamy at 3.8 g protein per 100 ml.",
+        "description": "Our flagship fresh whole milk comes from a single herd grazing at 1,760 m altitude. Pasteurized at low temperature to preserve natural enzymes and flavor. Bottled in glass to maintain purity. Delivered within 24 hours of milking.",
+        "specs": [
+          {
+            "k": "Volume",
+            "v": "950 ml"
+          },
+          {
+            "k": "Protein",
+            "v": "3.8 g / 100 ml"
+          },
+          {
+            "k": "Fat",
+            "v": "3.6 g / 100 ml"
+          },
+          {
+            "k": "Lactose",
+            "v": "4.8 g / 100 ml"
+          },
+          {
+            "k": "Calories",
+            "v": "65 kcal / 100 ml"
+          },
+          {
+            "k": "Pasteurization",
+            "v": "Low-temperature (63°C, 30 min)"
+          },
+          {
+            "k": "Shelf Life",
+            "v": "7 days refrigerated"
+          },
+          {
+            "k": "Packaging",
+            "v": "Glass bottle"
+          },
+          {
+            "k": "Certification",
+            "v": "ISO 22000, HACCP, Organic (China)"
+          }
+        ],
+        "highlights": [
+          "Single-herd, grass-fed",
+          "Low-temperature pasteurized",
+          "3.8 g protein per 100 ml",
+          "Glass bottle, no plastic"
+        ],
+        "imageKeyword": "milk,bottle,glass",
+        "image": "https://loremflickr.com/800/600/milk,bottle,glass"
+      },
+      {
+        "id": "p2",
+        "name": "Pure Set Yogurt 400 g",
+        "slug": "pure-set-yogurt",
+        "categoryId": "c1",
+        "price": "¥22.5",
+        "summary": "Thick-set and gently cultured with zero added sugar — just milk and live cultures.",
+        "description": "Made from our fresh whole milk, gently cultured for 12 hours to achieve a naturally thick, creamy texture. No gelatin, no pectin, no sugar. Contains live Lactobacillus bulgaricus and Streptococcus thermophilus.",
+        "specs": [
+          {
+            "k": "Weight",
+            "v": "400 g"
+          },
+          {
+            "k": "Protein",
+            "v": "4.2 g / 100 g"
+          },
+          {
+            "k": "Fat",
+            "v": "3.8 g / 100 g"
+          },
+          {
+            "k": "Sugar",
+            "v": "4.5 g / 100 g (naturally occurring lactose)"
+          },
+          {
+            "k": "Calories",
+            "v": "72 kcal / 100 g"
+          },
+          {
+            "k": "Live Cultures",
+            "v": "≥ 10⁷ CFU / g"
+          },
+          {
+            "k": "Ingredients",
+            "v": "Fresh whole milk, live cultures"
+          },
+          {
+            "k": "Shelf Life",
+            "v": "21 days refrigerated"
+          },
+          {
+            "k": "Packaging",
+            "v": "Glass jar with metal lid"
+          }
+        ],
+        "highlights": [
+          "Zero added sugar",
+          "Thick-set, no gelatin",
+          "Live cultures",
+          "Glass jar packaging"
+        ],
+        "imageKeyword": "yogurt,jar,spoon",
+        "image": "https://loremflickr.com/800/600/yogurt,jar,spoon"
+      },
+      {
+        "id": "p3",
+        "name": "UHT Whole Milk 250 ml × 12",
+        "slug": "uht-whole-milk-case",
+        "categoryId": "c2",
+        "price": "¥48.0",
+        "summary": "The same single-herd milk, ultra-heat treated for the pantry. Six-month",
+        "description": "Our alpine whole milk, ultra-heat treated at 135°C for 2 seconds to achieve long shelf life while preserving the creamy taste. Packed in aseptic cartons. Perfect for stocking up or taking on trips.",
+        "specs": [
+          {
+            "k": "Volume per pack",
+            "v": "250 ml"
+          },
+          {
+            "k": "Packs per case",
+            "v": "12"
+          },
+          {
+            "k": "Protein",
+            "v": "3.4 g / 100 ml"
+          },
+          {
+            "k": "Fat",
+            "v": "3.5 g / 100 ml"
+          },
+          {
+            "k": "Shelf Life",
+            "v": "6 months (unopened)"
+          },
+          {
+            "k": "Storage",
+            "v": "Room temperature, refrigerate after opening"
+          },
+          {
+            "k": "Packaging",
+            "v": "Aseptic Tetra Pak carton"
+          },
+          {
+            "k": "Certification",
+            "v": "ISO 22000, HACCP"
+          }
+        ],
+        "highlights": [
+          "Same single-herd milk",
+          "6-month shelf life",
+          "No refrigeration needed",
+          "Aseptic packaging"
+        ],
+        "imageKeyword": "milk,carton,box",
+        "image": "https://loremflickr.com/800/600/milk,carton,box"
+      },
+      {
+        "id": "p4",
+        "name": "High-Calcium Kids Milk 200 ml × 6",
+        "slug": "high-calcium-kids-milk",
+        "categoryId": "c2",
+        "price": "¥39.0",
+        "summary": "Fortified with calcium and vitamin D for growing children. Same pure alpine milk base, no artificial flavors.",
+        "description": "Specially formulated for children aged 3–12. Made from our fresh whole milk, fortified with calcium carbonate and vitamin D3. No added sugar, no artificial colors or flavors. Packed in kid-friendly 200 ml cartons.",
+        "specs": [
+          {
+            "k": "Volume per pack",
+            "v": "200 ml"
+          },
+          {
+            "k": "Packs per case",
+            "v": "6"
+          },
+          {
+            "k": "Calcium",
+            "v": "180 mg / 100 ml"
+          },
+          {
+            "k": "Vitamin D",
+            "v": "2.5 µg / 100 ml"
+          },
+          {
+            "k": "Protein",
+            "v": "3.6 g / 100 ml"
+          },
+          {
+            "k": "Fat",
+            "v": "3.4 g / 100 ml"
+          },
+          {
+            "k": "Sugar",
+            "v": "4.6 g / 100 ml (no added sugar)"
+          },
+          {
+            "k": "Shelf Life",
+            "v": "6 months (unopened)"
+          },
+          {
+            "k": "Packaging",
+            "v": "Tetra Pak carton with straw"
+          },
+          {
+            "k": "Age Recommendation",
+            "v": "3–12 years"
+          }
+        ],
+        "highlights": [
+          "High calcium + vitamin D",
+          "No added sugar",
+          "Kid-friendly carton",
+          "Same pure alpine milk"
+        ],
+        "imageKeyword": "milk,children,breakfast",
+        "image": "https://loremflickr.com/800/600/milk,children,breakfast"
+      },
+      {
+        "id": "p5",
+        "name": "Alpine Cheddar 200 g",
+        "slug": "alpine-cheddar",
+        "categoryId": "c3",
+        "price": "¥58.0",
+        "summary": "Aged 12 months, made from our grass-fed herd's milk. Firm, nutty, with a hint of alpine herbs.",
+        "description": "Our signature cheddar is made from the milk of cows grazing on alpine pastures rich in wild herbs and flowers. Aged for a minimum of 12 months in our mountain cellar. The result is a firm, crumbly cheese with a complex nutty flavor and a lingering finish.",
+        "specs": [
+          {
+            "k": "Weight",
+            "v": "200 g"
+          },
+          {
+            "k": "Aging",
+            "v": "12 months"
+          },
+          {
+            "k": "Milk Source",
+            "v": "Grass-fed Nanshan herd"
+          },
+          {
+            "k": "Fat",
+            "v": "34 g / 100 g"
+          },
+          {
+            "k": "Protein",
+            "v": "25 g / 100 g"
+          },
+          {
+            "k": "Calcium",
+            "v": "720 mg / 100 g"
+          },
+          {
+            "k": "Rennet",
+            "v": "Vegetable rennet"
+          },
+          {
+            "k": "Packaging",
+            "v": "Waxed paper, vacuum-sealed"
+          },
+          {
+            "k": "Storage",
+            "v": "Refrigerated, 2–8°C"
+          }
+        ],
+        "highlights": [
+          "Aged 12 months",
+          "Grass-fed milk",
+          "Nutty, alpine herb notes",
+          "Vegetable rennet"
+        ],
+        "imageKeyword": "cheddar,cheese,aged",
+        "image": "https://loremflickr.com/800/600/cheddar,cheese,aged"
+      },
+      {
+        "id": "p6",
+        "name": "Grass-Fed Butter 200 g",
+        "slug": "grass-fed-butter",
+        "categoryId": "c3",
+        "price": "¥32.0",
+        "summary": "Slow-churned from the cream of our grass-fed herd. Deep golden color, rich flavor.",
+        "description": "Our butter is made by slowly churning the fresh cream from our grass-fed cows. The high beta-carotene content from the alpine grass gives it a deep golden color. Perfect for baking, spreading, or finishing dishes.",
+        "specs": [
+          {
+            "k": "Weight",
+            "v": "200 g"
+          },
+          {
+            "k": "Milk Source",
+            "v": "Grass-fed Nanshan herd"
+          },
+          {
+            "k": "Fat",
+            "v": "82 g / 100 g"
+          },
+          {
+            "k": "Protein",
+            "v": "0.8 g / 100 g"
+          },
+          {
+            "k": "Salt",
+            "v": "0.1 g / 100 g (unsalted)"
+          },
+          {
+            "k": "Churning Method",
+            "v": "Slow-churned, traditional"
+          },
+          {
+            "k": "Color",
+            "v": "Deep golden (natural beta-carotene)"
+          },
+          {
+            "k": "Packaging",
+            "v": "Waxed paper wrapped"
+          },
+          {
+            "k": "Storage",
+            "v": "Refrigerated, 2–8°C"
+          }
+        ],
+        "highlights": [
+          "Grass-fed cream",
+          "Slow-churned",
+          "Deep golden color",
+          "Unsalted, pure flavor"
+        ],
+        "imageKeyword": "butter,block,dairy",
+        "image": "https://loremflickr.com/800/600/butter,block,dairy"
+      },
+      {
+        "id": "p7",
+        "name": "Fresh Whole Milk 500 ml",
+        "slug": "fresh-whole-milk-500ml",
+        "categoryId": "c1",
+        "price": "¥9.9",
+        "summary": "Same single-herd fresh milk in a convenient 500 ml size. Perfect for single households or on-the-go.",
+        "description": "Our classic fresh whole milk in a smaller 500 ml glass bottle. Same low-temperature pasteurization, same grass-fed herd, same creamy taste. Ideal for smaller households or for taking to the office.",
+        "specs": [
+          {
+            "k": "Volume",
+            "v": "500 ml"
+          },
+          {
+            "k": "Protein",
+            "v": "3.8 g / 100 ml"
+          },
+          {
+            "k": "Fat",
+            "v": "3.6 g / 100 ml"
+          },
+          {
+            "k": "Pasteurization",
+            "v": "Low-temperature (63°C, 30 min)"
+          },
+          {
+            "k": "Shelf Life",
+            "v": "7 days refrigerated"
+          },
+          {
+            "k": "Packaging",
+            "v": "Glass bottle"
+          }
+        ],
+        "highlights": [
+          "Convenient 500 ml size",
+          "Same single-herd milk",
+          "Glass bottle"
+        ],
+        "imageKeyword": "milk,bottle,small",
+        "image": ""
+      },
+      {
+        "id": "p8",
+        "name": "Pure Set Yogurt 200 g",
+        "slug": "pure-set-yogurt-200g",
+        "categoryId": "c1",
+        "price": "¥13.5",
+        "summary": "Our signature set yogurt in a smaller 200 g jar. Perfect for a single serving or lunchbox.",
+        "description": "The same thick-set, unsweetened yogurt as our 400 g version, now in a convenient 200 g jar. Made with just fresh whole milk and live cultures. Ideal for a quick breakfast or a healthy snack.",
+        "specs": [
+          {
+            "k": "Weight",
+            "v": "200 g"
+          },
+          {
+            "k": "Protein",
+            "v": "4.2 g / 100 g"
+          },
+          {
+            "k": "Fat",
+            "v": "3.8 g / 100 g"
+          },
+          {
+            "k": "Live Cultures",
+            "v": "≥ 10⁷ CFU / g"
+          },
+          {
+            "k": "Shelf Life",
+            "v": "21 days refrigerated"
+          },
+          {
+            "k": "Packaging",
+            "v": "Glass jar"
+          }
+        ],
+        "highlights": [
+          "Single-serving size",
+          "Zero added sugar",
+          "Live cultures"
+        ],
+        "imageKeyword": "yogurt,jar,small",
+        "image": ""
+      },
+      {
+        "id": "p9",
+        "name": "UHT Whole Milk 1 L",
+        "slug": "uht-whole-milk-1l",
+        "categoryId": "c2",
+        "price": "¥22.0",
+        "summary": "Family-size 1 L carton of our UHT whole milk. Same alpine taste, longer shelf life.",
+        "description": "Our UHT whole milk in a 1-liter family-size carton. Perfect for households that go through milk quickly. Same single-herd milk, ultra-heat treated for a 6-month shelf life.",
+        "specs": [
+          {
+            "k": "Volume",
+            "v": "1 L"
+          },
+          {
+            "k": "Protein",
+            "v": "3.4 g / 100 ml"
+          },
+          {
+            "k": "Fat",
+            "v": "3.5 g / 100 ml"
+          },
+          {
+            "k": "Shelf Life",
+            "v": "6 months (unopened)"
+          },
+          {
+            "k": "Packaging",
+            "v": "Tetra Pak carton"
+          }
+        ],
+        "highlights": [
+          "Family-size 1 L",
+          "6-month shelf life",
+          "Same single-herd milk"
+        ],
+        "imageKeyword": "milk,carton,large",
+        "image": ""
+      },
+      {
+        "id": "p10",
+        "name": "Alpine Cheddar 500 g",
+        "slug": "alpine-cheddar-500g",
+        "categoryId": "c3",
+        "price": "¥128.0",
+        "summary": "Our aged cheddar in a larger 500 g block. Perfect for cheese boards or grating.",
+        "description": "The same 12-month aged cheddar in a 500 g block. Made from the milk of our grass-fed herd. Firm, crumbly, with a complex nutty flavor. Ideal for cheese boards, grating over pasta, or enjoying with a glass of wine.",
+        "specs": [
+          {
+            "k": "Weight",
+            "v": "500 g"
+          },
+          {
+            "k": "Aging",
+            "v": "12 months"
+          },
+          {
+            "k": "Fat",
+            "v": "34 g / 100 g"
+          },
+          {
+            "k": "Protein",
+            "v": "25 g / 100 g"
+          },
+          {
+            "k": "Packaging",
+            "v": "Vacuum-sealed"
+          }
+        ],
+        "highlights": [
+          "Larger 500 g block",
+          "Aged 12 months",
+          "Perfect for cheese boards"
+        ],
+        "imageKeyword": "cheddar,block,large",
+        "image": ""
+      },
+      {
+        "id": "p11",
+        "name": "Grass-Fed Butter 100 g",
+        "slug": "grass-fed-butter-100g",
+        "categoryId": "c3",
+        "price": "¥18.0",
+        "summary": "Our slow-churned butter in a smaller 100 g pack. Ideal for occasional use or travel.",
+        "description": "The same grass-fed butter in a convenient 100 g pack. Slow-churned from the cream of our grass-fed herd. Deep golden color, rich flavor. Perfect for spreading on toast or adding to recipes.",
+        "specs": [
+          {
+            "k": "Weight",
+            "v": "100 g"
+          },
+          {
+            "k": "Milk Source",
+            "v": "Grass-fed Nanshan herd"
+          },
+          {
+            "k": "Fat",
+            "v": "82 g / 100 g"
+          },
+          {
+            "k": "Protein",
+            "v": "0.8 g / 100 g"
+          },
+          {
+            "k": "Salt",
+            "v": "0.1 g / 100 g (unsalted)"
+          },
+          {
+            "k": "Churning Method",
+            "v": "Slow-churned, traditional"
+          },
+          {
+            "k": "Color",
+            "v": "Deep golden (natural beta-carotene)"
+          },
+          {
+            "k": "Packaging",
+            "v": "Waxed paper wrapped"
+          },
+          {
+            "k": "Storage",
+            "v": "Refrigerated, 2–8°C"
+          }
+        ],
+        "highlights": [
+          "Small 100 g pack",
+          "Grass-fed cream",
+          "Slow-churned"
+        ],
+        "imageKeyword": "butter,block,small",
+        "image": ""
+      },
+      {
+        "id": "p12",
+        "name": "High-Calcium Kids Milk 200 ml × 12",
+        "slug": "high-calcium-kids-milk-12pack",
+        "categoryId": "c2",
+        "price": "¥72.0",
+        "summary": "Bulk pack of our high-calcium kids milk. Perfect for school lunches and busy mornings.",
+        "description": "Our high-calcium kids milk in a bulk 12-pack. Fortified with calcium and vitamin D for growing children. Same pure alpine milk base, no artificial flavors. Each 200 ml carton comes with a straw.",
+        "specs": [
+          {
+            "k": "Volume per pack",
+            "v": "200 ml"
+          },
+          {
+            "k": "Packs per case",
+            "v": "12"
+          },
+          {
+            "k": "Calcium",
+            "v": "180 mg / 100 ml"
+          },
+          {
+            "k": "Vitamin D",
+            "v": "2.5 µg / 100 ml"
+          },
+          {
+            "k": "Shelf Life",
+            "v": "6 months (unopened)"
+          },
+          {
+            "k": "Packaging",
+            "v": "Tetra Pak carton with straw"
+          }
+        ],
+        "highlights": [
+          "Bulk 12-pack",
+          "High calcium + vitamin D",
+          "No added sugar"
+        ],
+        "imageKeyword": "milk,children,carton,pack",
+        "image": ""
+      }
+    ],
+    "cases": [
+      {
+        "id": "case1",
+        "title": "Cloud Pine Coffee switches to Nanshan milk",
+        "slug": "cloud-pine-coffee",
+        "client": "Cloud Pine Coffee",
+        "industry": "Café / Coffee Shop",
+        "summary": "A specialty coffee shop in Changsha switched to Nanshan fresh whole milk and saw immediate improvement in latte quality and customer satisfaction.",
+        "challenge": "Cloud Pine Coffee was using a national brand of UHT milk for their lattes and cappuccinos. The owner, Zhao Mingyu, felt the milk was too thin and the flavor was flat, especially when steamed. Customers were not complaining, but repeat visits were plateauing.",
+        "solution": "We provided a trial of our fresh whole milk. After a week of testing, the barista team reported silkier microfoam, better sweetness balance, and a creamier mouthfeel. Cloud Pine switched exclusively to Nanshan milk for all coffee beverages.",
+        "results": [
+          "Customer repeat rate increased by 18% within one month",
+          "Positive feedback on latte art and taste from 90% of surveyed customers",
+          "Milk consumption increased by 25% as customers ordered more milk-based drinks"
+        ],
+        "imageKeyword": "coffee,latte,milk,steam",
+        "image": ""
+      },
+      {
+        "id": "case2",
+        "title": "Changsha International School adopts Nanshan kids milk",
+        "slug": "changsha-international-school",
+        "client": "Changsha International School",
+        "industry": "Education / School Food Service",
+        "summary": "A leading international school in Changsha replaced their previous milk supplier with Nanshan High-Calcium Kids Milk for their daily lunch program.",
+        "challenge": "The school wanted a milk option that was both nutritious and appealing to children aged 3–12. Their previous supplier offered a reconstituted milk product with added sugar and artificial flavors. Parents were concerned about ingredients.",
+        "solution": "We proposed our High-Calcium Kids Milk, which is made from pure alpine milk with no added sugar and fortified with calcium and vitamin D. We provided a bulk pricing plan and a trial for the school's 800 students.",
+        "results": [
+          "100% of students accepted the new milk within the first week",
+          "Parent satisfaction survey scored 4.8/5 for nutritional value",
+          "School renewed annual contract with a 15% volume increase"
+        ],
+        "imageKeyword": "school,children,milk,lunch",
+        "image": ""
+      },
+      {
+        "id": "case3",
+        "title": "Home subscription program reaches 50,000 families",
+        "slug": "home-subscription-program",
+        "client": "Nanshan Dairy Home Delivery",
+        "industry": "Direct-to-Consumer / Home Delivery",
+        "summary": "Nanshan Dairy's home subscription program for fresh milk and yogurt grew from 5,000 to 50,000 families in two years through a focus on cold-chain reliability and customer education.",
+        "challenge": "Building a home delivery network for fresh dairy in a mountainous region with scattered towns. Maintaining cold chain integrity from pasture to doorstep was the biggest operational challenge.",
+        "solution": "We invested in a fleet of refrigerated vans and insulated delivery boxes with temperature loggers. We also developed a mobile app for subscribers to track their delivery and scan bottles for traceability.",
+        "results": [
+          "50,000 active home subscribers across Hunan province",
+          "99.2% on-time delivery rate",
+          "Customer retention rate of 85% year-over-year"
+        ],
+        "imageKeyword": "delivery,milk,home,refrigerated",
+        "image": ""
+      },
+      {
+        "id": "case4",
+        "title": "Alpine Cheddar featured in Michelin-starred restaurant",
+        "slug": "michelin-starred-restaurant",
+        "client": "Jing Restaurant, Changsha",
+        "industry": "Fine Dining / Hospitality",
+        "summary": "A Michelin-starred restaurant in Changsha selected Nanshan Alpine Cheddar for their cheese board and a signature pasta dish.",
+        "challenge": "Jing Restaurant's head chef was looking for a local cheese that could match the quality of imported artisanal cheddars. They needed a consistent supply of aged cheese with a unique flavor profile.",
+        "solution": "We provided samples of our 12-month aged Alpine Cheddar. The chef was impressed by the nutty, complex flavor and the firm, crumbly texture. We worked out a weekly supply agreement with dedicated cold-chain logistics.",
+        "results": [
+          "Alpine Cheddar became a permanent item on the cheese board",
+          "Signature 'Alpine Cheddar & Truffle Pasta' dish became a bestseller",
+          "Restaurant featured Nanshan Dairy in their 'Local Heroes' menu series"
+        ],
+        "imageKeyword": "restaurant,cheese,cheddar,platter",
+        "image": ""
+      }
+    ],
+    "team": [
+      {
+        "name": "Zhang Wei",
+        "role": "Founder & Herd Master",
+        "bio": "Zhang Wei is the third-generation dairy farmer on the Nanshan highlands. He grew up milking cows by hand and now oversees a herd of 12,000 grass-fed cows. His philosophy: 'Happy cows, pure milk.'",
+        "imageKeyword": "portrait,farmer,man,mountain"
+      },
+      {
+        "name": "Li Na",
+        "role": "Head of Quality & Cold Chain",
+        "bio": "Li Na joined Nanshan Dairy after a decade in food safety at a multinational dairy company. She designed our 24-hour cold chain system and ensures every bottle meets ISO 22000 standards.",
+        "imageKeyword": "portrait,woman,laboratory"
+      },
+      {
+        "name": "Chen Yating",
+        "role": "Customer & Community Manager",
+        "bio": "Chen Yating is a mother of two and a passionate advocate for real food. She leads our home subscriber program and hosts farm tours for families. She knows every subscriber by name.",
+        "imageKeyword": "portrait,woman,smiling,farm"
+      },
+      {
+        "name": "Wang Lei",
+        "role": "Master Cheesemaker",
+        "bio": "Wang Lei trained in the Alps and returned to Nanshan to create our signature cheddar and butter. He believes the secret to great cheese is the grass the cows eat.",
+        "imageKeyword": "portrait,man,cheese,cellar"
+      },
+      {
+        "name": "Zhao Mingyu",
+        "role": "Head of Wholesale & Partnerships",
+        "bio": "Zhao Mingyu is a former café owner who understands the needs of coffee shops and restaurants. He built our wholesale program from scratch, now serving over 200 businesses.",
+        "imageKeyword": "portrait,man,coffee,shop"
+      }
+    ],
+    "posts": [
+      {
+        "id": "post1",
+        "title": "Why single-herd milk matters for your morning coffee",
+        "slug": "single-herd-milk-coffee",
+        "date": "2025-03-15",
+        "excerpt": "Discover why baristas and home brewers are switching to single-herd milk for a creamier, sweeter latte.",
+        "imageKeyword": "coffee,latte,milk,barista",
+        "categoryId": null,
+        "content": "When you pour milk into your morning coffee, you're not just adding a white liquid — you're adding a complex mixture of proteins, fats, and sugars that can make or break your brew. Single-herd milk, like the fresh whole milk from Nanshan Dairy, offers a consistency that blended milk simply cannot match. Here's why it matters.\n\nFirst, consider the protein content. Our fresh whole milk contains 3.8 grams of protein per 100 milliliters, significantly higher than the industry average of 3.2 grams. This higher protein content creates a more stable microfoam when steamed, allowing baristas to create latte art with precision and hold it for longer. The milk's natural sweetness, derived from the alpine grass diet of our cows, also means you need less sugar to achieve a balanced flavor.\n\nSecond, the fat content plays a crucial role. At 3.6 grams per 100 milliliters, our milk provides a creamy mouthfeel that coats the palate without overwhelming the coffee's flavor notes. This is particularly important for single-origin espressos, where the milk should complement rather than mask the bean's character.\n\nThird, the freshness factor cannot be overstated. Our milk is pasteurized within 24 hours of milking and delivered within 24 hours. This rapid cold chain preserves the natural enzymes and volatile compounds that contribute to the milk's flavor. In contrast, UHT milk, which is heated to 135°C, loses many of these delicate compounds, resulting in a cooked or flat taste.\n\nFinally, there's the traceability aspect. Every bottle of Nanshan milk can be traced back to the specific pasture block where the herd grazed that morning. This means you're not just getting milk — you're getting a snapshot of a specific time and place in the Nanshan highlands. For coffee enthusiasts who care about origin, this adds a layer of storytelling to every cup.\n\nIn summary, single-herd milk offers consistency, quality, and a connection to the land that blended milk cannot replicate. Whether you're a home brewer or a professional barista, making the switch to single-herd milk is one of the simplest ways to elevate your coffee experience."
+      },
+      {
+        "id": "post2",
+        "title": "A day in the life of a Nanshan pasture cow",
+        "slug": "day-in-life-pasture-cow",
+        "date": "2025-02-28",
+        "excerpt": "Follow our grass-fed herd from sunrise grazing to evening milking. It's a life of fresh air, alpine grass, and gentle care.",
+        "imageKeyword": "cow,pasture,mountain,sunrise",
+        "categoryId": null,
+        "content": "At 5:30 AM, the first rays of sunlight hit the Nanshan highlands at 1,760 meters above sea level. The mist lifts from the valleys, and the herd of 12,000 grass-fed cows begins to stir. This is the start of a typical day for our cows, and it's a routine that has been refined over three generations.\n\nBy 6:00 AM, the cows are led out to pasture. Our grazing land spans over 2,000 hectares of alpine meadows, rich in wild herbs, clover, and native grasses. The cows are free to roam and choose their own grazing spots, a practice that mimics their natural behavior and contributes to the quality of their milk. Each cow consumes approximately 50 kilograms of fresh grass per day, supplemented with mineral licks to ensure optimal health.\n\nAt 10:00 AM, the cows are brought to the milking parlor. Our state-of-the-art rotary milking system can handle 80 cows at a time, with each milking session lasting about 8 minutes. The milk flows directly from the cow to a chilled storage tank, where it is cooled to 4°C within minutes. This rapid cooling is the first step in our 24-hour cold chain.\n\nAfter milking, the cows return to pasture for the afternoon. They spend the rest of the day grazing, resting, and socializing. Our herd managers monitor the cows' health using wearable sensors that track activity levels, rumination time, and body temperature. Any signs of illness are detected early, and the cow is isolated for treatment.\n\nAt 4:00 PM, the second milking session begins. The evening milk is typically richer in fat content, as the cows have been grazing all day. This milk is often used for our butter and cheese production, where higher fat content is desirable.\n\nBy 6:00 PM, the cows are settled in their barns for the night. The barns are open-sided, allowing fresh mountain air to circulate. The cows have access to clean water and hay throughout the night. Our team conducts a final check at 9:00 PM to ensure all cows are healthy and comfortable.\n\nThis daily rhythm — grazing, milking, resting — is the foundation of our dairy. It's a life of fresh air, alpine grass, and gentle care. And it's why every bottle of Nanshan milk tastes like the mountains it comes from."
+      },
+      {
+        "id": "post3",
+        "title": "The science behind our 24-hour cold chain",
+        "slug": "science-24-hour-cold-chain",
+        "date": "2025-02-10",
+        "excerpt": "How we keep your milk fresh from pasture to doorstep with temperature-controlled precision.",
+        "imageKeyword": "cold,chain,refrigerated,truck",
+        "categoryId": null,
+        "content": "When you open a bottle of Nanshan fresh whole milk, you're tasting milk that was inside a cow less than 24 hours ago. This remarkable freshness is made possible by our 24-hour cold chain, a meticulously designed system that maintains a constant temperature of 2–4°C from the moment the milk leaves the cow until it arrives at your doorstep.\n\nThe journey begins in the milking parlor. As soon as the milk is extracted, it flows through stainless steel pipes that are chilled to 4°C. The milk enters a plate heat exchanger, where it is rapidly cooled from 37°C (cow body temperature) to 4°C in less than 30 seconds. This rapid cooling is critical because it inhibits the growth of bacteria and preserves the milk's natural enzymes.\n\nFrom the heat exchanger, the milk is stored in insulated stainless steel tanks at 2°C. Every tank is equipped with a temperature logger that records data every 5 minutes. If the temperature rises above 4°C, an alarm is triggered, and the system automatically adjusts the cooling.\n\nWithin 2 hours of milking, the milk is loaded onto our refrigerated trucks. Each truck is equipped with a dual-compressor refrigeration system that can maintain 2–4°C even in the hottest summer months. The trucks are also fitted with GPS trackers and temperature sensors that transmit real-time data to our quality control center.\n\nAt our processing facility, the milk is pasteurized using the low-temperature method (63°C for 30 minutes). This method preserves more of the milk's natural flavor and nutritional content compared to high-temperature short-time (HTST) pasteurization. After pasteurization, the milk is immediately cooled back to 2°C and bottled in glass containers.\n\nThe bottled milk is then loaded onto our delivery vans, which are divided into temperature-controlled zones. Fresh milk is kept at 2°C, yogurt at 4°C, and cheese at 6°C. Each delivery van carries a temperature data logger that records conditions throughout the route.\n\nFinally, the milk is delivered to your doorstep in insulated boxes. These boxes are designed to maintain 4°C for up to 8 hours, ensuring the milk stays fresh even if you're not home when it arrives. Our delivery drivers are trained to handle the boxes with care and to check the temperature of each box before leaving it.\n\nThe result of this meticulous system is milk that tastes as fresh as if you had milked the cow yourself. It's a testament to the science and dedication that goes into every bottle of Nanshan dairy."
+      },
+      {
+        "id": "post4",
+        "title": "5 ways to use set yogurt beyond breakfast",
+        "slug": "5-ways-set-yogurt",
+        "date": "2025-01-20",
+        "excerpt": "From marinades to desserts, our pure set yogurt is a versatile kitchen staple. Here are five creative ideas.",
+        "imageKeyword": "yogurt,recipe,bowl,toppings",
+        "categoryId": null,
+        "content": "Our Pure Set Yogurt is made with just two ingredients: fresh whole milk and live cultures. It's thick, creamy, and tangy — and it's far more versatile than you might think. Here are five ways to use it beyond the breakfast bowl.\n\n1. **Marinade for meats**: The natural acidity of yogurt helps tenderize meat while adding a subtle tang. Mix our set yogurt with garlic, ginger, turmeric, and cumin to create a marinade for chicken or lamb. Let it sit for at least 4 hours (or overnight) before grilling or roasting. The yogurt creates a crust that locks in moisture, resulting in incredibly tender meat.\n\n2. **Creamy salad dressing**: Replace mayonnaise or buttermilk with our set yogurt for a lighter, tangier dressing. Whisk together 3 tablespoons of yogurt, 1 tablespoon of olive oil, 1 teaspoon of Dijon mustard, and a squeeze of lemon juice. Add chopped fresh herbs like dill, parsley, or chives. This dressing works beautifully on green salads, potato salad, or coleslaw.\n\n3. **Baking substitute**: Use yogurt as a substitute for sour cream or buttermilk in baking. Replace half the butter or oil in a cake recipe with an equal amount of yogurt for a moister, lighter texture. The acidity of the yogurt reacts with baking soda to create a tender crumb. Try it in banana bread, muffins, or scones.\n\n4. **Frozen yogurt pops**: Mix our set yogurt with pureed fruit (mango, strawberry, or blueberry) and a touch of honey. Pour into popsicle molds and freeze for at least 4 hours. These homemade frozen yogurt pops are a healthy alternative to ice cream, with no added sugar or artificial ingredients.\n\n5. **Savory dips and spreads**: Combine yogurt with roasted garlic, tahini, and lemon juice for a creamy hummus-like dip. Or mix it with finely chopped cucumber, mint, and a pinch of salt for a refreshing tzatziki. These dips are perfect for vegetable sticks, pita bread, or as a sauce for grilled meats.\n\nOur Pure Set Yogurt is a blank canvas for both sweet and savory creations. Its thick, creamy texture and clean flavor make it a versatile ingredient that belongs in every kitchen. Try one of these ideas today and discover a new way to enjoy yogurt."
+      },
+      {
+        "id": "post5",
+        "title": "Meet our master cheesemaker: Wang Lei",
+        "slug": "meet-master-cheesemaker-wang-lei",
+        "date": "2025-01-05",
+        "excerpt": "Wang Lei shares his journey from the Alps to the Nanshan highlands, and what makes our cheddar unique.",
+        "imageKeyword": "cheese,cheesemaker,cellar,aging",
+        "categoryId": null
+      },
+      {
+        "id": "post6",
+        "title": "How to read our milk traceability code",
+        "slug": "how-to-read-traceability-code",
+        "date": "2024-12-15",
+        "excerpt": "Every bottle of Nanshan milk has a code that tells you exactly where and when it was produced. Here's how to scan it.",
+        "imageKeyword": "milk,bottle,scan,code",
+        "categoryId": null
+      }
+    ],
+    "testimonials": [
+      {
+        "quote": "The fresh whole milk tastes like the milk I remember from my grandmother's village — rich, sweet, and nothing like supermarket cartons.",
+        "author": "Lin Wei",
+        "role": "Home subscriber, Changsha",
+        "company": ""
+      },
+      {
+        "quote": "We switched our café to Nanshan milk for lattes and customers noticed within a week. The microfoam is silkier and the flavor carries through espresso.",
+        "author": "Zhao Mingyu",
+        "role": "Owner, Cloud Pine Coffee",
+        "company": "Cloud Pine Coffee"
+      },
+      {
+        "quote": "The set yogurt has two ingredients and my kids still ask for it every morning. That almost never happens with anything unsweetened.",
+        "author": "Chen Yating",
+        "role": "Mother of two, Huaihua",
+        "company": ""
+      },
+      {
+        "quote": "I've been buying Nanshan butter for my bakery for a year. The flavor is consistently rich and the color is beautiful. My croissants have never been better.",
+        "author": "Sophie Laurent",
+        "role": "Head Baker, Le Pain Quotidien Changsha",
+        "company": "Le Pain Quotidien"
+      },
+      {
+        "quote": "The traceability feature gives me peace of mind. I can scan the bottle and see exactly when the milk was produced. That's transparency I trust.",
+        "author": "David Chen",
+        "role": "Father of two, Shenzhen",
+        "company": ""
+      },
+      {
+        "quote": "We use Nanshan cheddar in our cheese fondue. It melts perfectly and has a nutty flavor that pairs beautifully with white wine.",
+        "author": "Marie Dupont",
+        "role": "Chef, La Montagne Restaurant",
+        "company": "La Montagne Restaurant"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Where is Nanshan Dairy located?",
+        "a": "Our pasture and dairy are located on the Nanshan highlands in Chengbu Miao Autonomous County, Hunan Province, China. The average altitude is 1,760 meters, which provides clean air, cool temperatures, and rich alpine grass for our herd."
+      },
+      {
+        "q": "What does 'single-herd' mean?",
+        "a": "Single-herd means all our milk comes from one group of cows that live together on our pasture. We never blend milk from other farms. This ensures consistent quality, flavor, and traceability from cow to bottle."
+      },
+      {
+        "q": "How long does fresh milk stay fresh?",
+        "a": "Our fresh whole milk has a shelf life of 7 days when kept refrigerated at 2–6°C. It is low-temperature pasteurized to preserve natural enzymes and flavor. Always check the 'best before' date on the bottle."
+      },
+      {
+        "q": "Do you deliver to my area?",
+        "a": "We currently deliver fresh dairy to most areas in Hunan Province. For other regions, we offer UHT milk and cheese via nationwide shipping. Contact us with your address and we'll check availability."
+      },
+      {
+        "q": "Is your milk organic?",
+        "a": "Our pasture is managed using organic practices, and we are certified organic by China's Organic Food Certification Center. We never use synthetic pesticides, herbicides, or hormones. Our cows are grass-fed and free-range."
+      },
+      {
+        "q": "Can I visit the farm?",
+        "a": "Yes! We offer guided farm tours for families and groups. You can see the cows, the milking parlor, and the cheese cellar. Tours must be booked in advance. Visit our Contact page to inquire."
+      },
+      {
+        "q": "Do you offer wholesale pricing for cafés?",
+        "a": "Absolutely. We have a dedicated wholesale program for cafés, restaurants, hotels, and retailers. We offer competitive pricing, flexible delivery schedules, and marketing support. Contact our wholesale team for a quote."
+      },
+      {
+        "q": "What is the traceability code on the bottle?",
+        "a": "Every bottle of Nanshan milk has a QR code that you can scan with your phone. It shows the milking date, batch number, and the specific pasture block the herd grazed that morning. It's our commitment to transparency."
+      }
+    ],
+    "stats": [
+      {
+        "value": "1956",
+        "label": "Year our alpine pasture was founded"
+      },
+      {
+        "value": "1,760 m",
+        "label": "Average altitude of our grazing land"
+      },
+      {
+        "value": "12,000+",
+        "label": "Grass-fed cows in the Nanshan herd"
+      },
+      {
+        "value": "300,000",
+        "label": "Families served fresh dairy every week"
+      }
+    ],
+    "features": [
+      {
+        "name": "One herd, our own",
+        "summary": "Every drop comes from our own grass-fed herd on the Nanshan highlands — we never buy or blend outside milk.",
+        "image": ""
+      },
+      {
+        "name": "24-hour cold chain",
+        "summary": "Milked at dawn, pasteurized by noon, chilled door-to-door. Fresh lines never sit longer than a day.",
+        "image": ""
+      },
+      {
+        "name": "Nothing added",
+        "summary": "No milk powder, no thickeners, no preservatives. Our ingredient lists are one or two words long.",
+        "image": ""
+      },
+      {
+        "name": "Traceable to the cow",
+        "summary": "Scan any bottle to see its milking date, batch, and the pasture block the herd grazed that morning.",
+        "image": ""
+      }
+    ],
+    "forms": [
+      {
+        "id": "inquiry",
+        "name": "General Inquiry",
+        "fields": [
+          {
+            "key": "name",
+            "label": "Your Name",
+            "type": "text",
+            "required": true
+          },
+          {
+            "key": "email",
+            "label": "Email Address",
+            "type": "email",
+            "required": true
+          },
+          {
+            "key": "message",
+            "label": "Your Message",
+            "type": "textarea",
+            "required": true
+          }
+        ],
+        "slug": "general-inquiry"
+      },
+      {
+        "id": "inquiry",
+        "title": "Get in touch",
+        "description": "We'd love to hear from you — whether you're a family looking to subscribe, a café owner interested in wholesale, or a journalist covering the alpine dairy movement.",
+        "fields": [
+          {
+            "label": "Your name",
+            "type": "text",
+            "required": true,
+            "placeholder": "e.g. Lin Wei"
+          },
+          {
+            "label": "Email address",
+            "type": "email",
+            "required": true,
+            "placeholder": "e.g. linwei@example.com"
+          },
+          {
+            "label": "Phone number",
+            "type": "tel",
+            "required": false,
+            "placeholder": "e.g. +86 138 0000 0000"
+          },
+          {
+            "label": "I am a...",
+            "type": "select",
+            "required": true,
+            "options": [
+              "Home subscriber",
+              "Café / restaurant owner",
+              "Retail partner",
+              "School / institution",
+              "Media / press",
+              "Other"
+            ]
+          },
+          {
+            "label": "Message",
+            "type": "textarea",
+            "required": true,
+            "placeholder": "Tell us how we can help..."
+          }
+        ],
+        "submitLabel": "Send message",
+        "successMessage": "Thank you! We'll get back to you within 24 hours."
+      },
+      {
+        "id": "subscribe",
+        "title": "Start your fresh dairy subscription",
+        "description": "Choose your weekly delivery plan and we'll bring the taste of the mountains to your doorstep.",
+        "fields": [
+          {
+            "label": "Full name",
+            "type": "text",
+            "required": true,
+            "placeholder": "e.g. Chen Yating"
+          },
+          {
+            "label": "Delivery address",
+            "type": "text",
+            "required": true,
+            "placeholder": "e.g. Building 3, 88 Wuyi Ave, Changsha"
+          },
+          {
+            "label": "Phone number",
+            "type": "tel",
+            "required": true,
+            "placeholder": "e.g. +86 139 0000 0000"
+          },
+          {
+            "label": "Preferred delivery day",
+            "type": "select",
+            "required": true,
+            "options": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday"
+            ]
+          },
+          {
+            "label": "Product selection",
+            "type": "checkbox_group",
+            "required": true,
+            "options": [
+              "Fresh Whole Milk 950 ml — ¥16.8",
+              "Fresh Whole Milk 500 ml — ¥9.9",
+              "Pure Set Yogurt 400 g — ¥22.5",
+              "Pure Set Yogurt 200 g — ¥13.5"
+            ]
+          },
+          {
+            "label": "Additional notes",
+            "type": "textarea",
+            "required": false,
+            "placeholder": "Any special requests..."
+          }
+        ],
+        "submitLabel": "Start subscription",
+        "successMessage": "Welcome to the Nanshan family! We'll confirm your first delivery within 24 hours."
+      },
+      {
+        "id": "wholesale",
+        "title": "Wholesale inquiry",
+        "description": "For cafés, restaurants, schools, and retailers. Let's talk volume pricing and cold-chain logistics.",
+        "fields": [
+          {
+            "label": "Business name",
+            "type": "text",
+            "required": true,
+            "placeholder": "e.g. Cloud Pine Coffee"
+          },
+          {
+            "label": "Contact person",
+            "type": "text",
+            "required": true,
+            "placeholder": "e.g. Zhao Mingyu"
+          },
+          {
+            "label": "Email address",
+            "type": "email",
+            "required": true,
+            "placeholder": "e.g. zhao@cloudpine.com"
+          },
+          {
+            "label": "Phone number",
+            "type": "tel",
+            "required": true,
+            "placeholder": "e.g. +86 137 0000 0000"
+          },
+          {
+            "label": "Business type",
+            "type": "select",
+            "required": true,
+            "options": [
+              "Café / coffee shop",
+              "Restaurant",
+              "School / institution",
+              "Hotel",
+              "Retail store",
+              "Other"
+            ]
+          },
+          {
+            "label": "Estimated weekly volume",
+            "type": "select",
+            "required": true,
+            "options": [
+              "Less than 50 L",
+              "50–200 L",
+              "200–500 L",
+              "500+ L"
+            ]
+          },
+          {
+            "label": "Message",
+            "type": "textarea",
+            "required": false,
+            "placeholder": "Tell us about your needs..."
+          }
+        ],
+        "submitLabel": "Send inquiry",
+        "successMessage": "Thank you for your interest! Our wholesale team will contact you within 1 business day."
+      },
+      {
+        "id": "inquiry",
+        "name": "inquiry",
+        "title": "Send us a message",
+        "fields": [
+          {
+            "name": "name",
+            "label": "Your name",
+            "type": "text",
+            "required": true,
+            "placeholder": "e.g. Lin Wei"
+          },
+          {
+            "name": "email",
+            "label": "Email address",
+            "type": "email",
+            "required": true,
+            "placeholder": "e.g. linwei@example.com"
+          },
+          {
+            "name": "phone",
+            "label": "Phone number",
+            "type": "tel",
+            "required": false,
+            "placeholder": "e.g. +86 138 0000 0000"
+          },
+          {
+            "name": "message",
+            "label": "Your message",
+            "type": "textarea",
+            "required": true,
+            "placeholder": "Tell us about your inquiry — wholesale, subscription, farm visit, or just to say hello."
+          }
+        ],
+        "submitLabel": "Send message",
+        "slug": "inquiry"
+      },
+      {
+        "id": "inquiry",
+        "type": "inquiry",
+        "title": "Send us a message",
+        "description": "Have a question about our dairy, want to place a wholesale order, or just want to say hello? We'd love to hear from you.",
+        "fields": [
+          {
+            "key": "name",
+            "label": "Your name",
+            "type": "text",
+            "required": true,
+            "placeholder": "e.g. Lin Wei"
+          },
+          {
+            "key": "email",
+            "label": "Email address",
+            "type": "email",
+            "required": true,
+            "placeholder": "you@example.com"
+          },
+          {
+            "key": "phone",
+            "label": "Phone number",
+            "type": "tel",
+            "required": false,
+            "placeholder": "+86 138 0000 0000"
+          },
+          {
+            "key": "subject",
+            "label": "Subject",
+            "type": "select",
+            "required": true,
+            "options": [
+              {
+                "value": "general",
+                "label": "General inquiry"
+              },
+              {
+                "value": "wholesale",
+                "label": "Wholesale / business"
+              },
+              {
+                "value": "subscription",
+                "label": "Home subscription"
+              },
+              {
+                "value": "feedback",
+                "label": "Feedback"
+              }
+            ]
+          },
+          {
+            "key": "message",
+            "label": "Your message",
+            "type": "textarea",
+            "required": true,
+            "placeholder": "Tell us how we can help…",
+            "maxlength": 2000
+          }
+        ],
+        "submitLabel": "Send message",
+        "successMessage": "Thank you! We'll get back to you within 24 hours."
+      }
+    ]
+  },
+  "media": [
+    {
+      "id": "hero",
+      "label": "首页主视觉",
+      "src": "https://loremflickr.com/900/1100/cow,pasture,mountain",
+      "alt": "Grass-fed dairy cows grazing on Nanshan alpine pasture"
+    },
+    {
+      "id": "form-inquiry-hero",
+      "label": "Contact page inquiry form background",
+      "src": "https://loremflickr.com/1200/600/dairy,farm,alpine",
+      "alt": "Alpine pasture with grazing cows and misty mountains in the background"
+    },
+    {
+      "id": "form-subscribe-hero",
+      "label": "Subscription form background",
+      "src": "https://loremflickr.com/1200/600/milk,bottle,delivery",
+      "alt": "Glass milk bottles being delivered to a doorstep in the morning light"
+    },
+    {
+      "id": "form-wholesale-hero",
+      "label": "Wholesale inquiry form background",
+      "src": "https://loremflickr.com/1200/600/cheese,wholesale,market",
+      "alt": "Wooden crates of cheese and butter in a wholesale market setting"
+    },
+    {
+      "id": "about-hero",
+      "label": "关于我们页主视觉",
+      "src": "https://loremflickr.com/900/1100/farm,mountain,pasture",
+      "alt": "Nanshan alpine pasture with grazing cows and mountain backdrop"
+    },
+    {
+      "id": "contact-hero",
+      "label": "联系我们页主视觉",
+      "src": "https://loremflickr.com/900/1100/dairy,farm,building",
+      "alt": "Nanshan Dairy farm buildings on the alpine pasture"
+    },
+    {
+      "id": "case-cloud-pine",
+      "label": "Cloud Pine Coffee案例图片",
+      "src": "https://loremflickr.com/800/600/coffee,latte,milk,steam",
+      "alt": "Barista pouring steamed milk into a latte at Cloud Pine Coffee"
+    },
+    {
+      "id": "case-school",
+      "label": "学校案例图片",
+      "src": "https://loremflickr.com/800/600/school,children,milk,lunch",
+      "alt": "Children drinking milk at school lunch"
+    },
+    {
+      "id": "case-subscription",
+      "label": "订阅案例图片",
+      "src": "https://loremflickr.com/800/600/delivery,milk,home,refrigerated",
+      "alt": "Nanshan Dairy home delivery van with insulated boxes"
+    },
+    {
+      "id": "case-restaurant",
+      "label": "餐厅案例图片",
+      "src": "https://loremflickr.com/800/600/restaurant,cheese,cheddar,platter",
+      "alt": "Cheese platter with Alpine Cheddar at Jing Restaurant"
+    },
+    {
+      "id": "team-zhang-wei",
+      "label": "张伟头像",
+      "src": "https://loremflickr.com/400/400/portrait,farmer,man,mountain",
+      "alt": "Portrait of Zhang Wei, Founder and Herd Master"
+    },
+    {
+      "id": "team-li-na",
+      "label": "李娜头像",
+      "src": "https://loremflickr.com/400/400/portrait,woman,laboratory",
+      "alt": "Portrait of Li Na, Head of Quality and Cold Chain"
+    },
+    {
+      "id": "team-chen-yating",
+      "label": "陈雅婷头像",
+      "src": "https://loremflickr.com/400/400/portrait,woman,smiling,farm",
+      "alt": "Portrait of Chen Yating, Customer and Community Manager"
+    },
+    {
+      "id": "post-coffee",
+      "label": "咖啡文章图片",
+      "src": "https://loremflickr.com/800/600/coffee,latte,milk,barista",
+      "alt": "Barista pouring milk into a latte"
+    },
+    {
+      "id": "post-cow-day",
+      "label": "奶牛日常文章图片",
+      "src": "https://loremflickr.com/800/600/cow,pasture,mountain,sunrise",
+      "alt": "Cows grazing on alpine pasture at sunrise"
+    },
+    {
+      "id": "post-cold-chain",
+      "label": "冷链文章图片",
+      "src": "https://loremflickr.com/800/600/cold,chain,refrigerated,truck",
+      "alt": "Refrigerated delivery truck"
+    },
+    {
+      "id": "post-yogurt",
+      "label": "酸奶食谱文章图片",
+      "src": "https://loremflickr.com/800/600/yogurt,recipe,bowl,toppings",
+      "alt": "Bowl of yogurt with toppings"
+    }
+  ],
+  "routes": {
+    "products": "products.html",
+    "productsDetail": "product-detail.html",
+    "casesDetail": "case-detail.html",
+    "postsDetail": "post-detail.html",
+    "productsDetailDir": "products/",
+    "casesDetailDir": "cases/",
+    "postsDetailDir": "posts/"
+  },
+  "tree": [
+    {
+      "page": "index.html",
+      "title": "Nanshan Dairy – Milk the way the mountains make it.",
+      "kind": "首页（叶子页·区块绑定）"
+    },
+    {
+      "page": "products.html",
+      "title": "All Products – Nanshan Dairy",
+      "kind": "根级分类",
+      "collection": "products",
+      "children": [
+        {
+          "category": "Fresh Dairy",
+          "id": "c1",
+          "instances": [
+            "Fresh Whole Milk 950 ml",
+            "Pure Set Yogurt 400 g",
+            "Fresh Whole Milk 500 ml",
+            "Pure Set Yogurt 200 g"
+          ]
+        },
+        {
+          "category": "Ambient Dairy",
+          "id": "c2",
+          "instances": [
+            "UHT Whole Milk 250 ml × 12",
+            "High-Calcium Kids Milk 200 ml × 6",
+            "UHT Whole Milk 1 L",
+            "High-Calcium Kids Milk 200 ml × 12"
+          ]
+        },
+        {
+          "category": "Cheese & More",
+          "id": "c3",
+          "instances": [
+            "Alpine Cheddar 200 g",
+            "Grass-Fed Butter 200 g",
+            "Alpine Cheddar 500 g",
+            "Grass-Fed Butter 100 g"
+          ]
+        }
+      ]
+    },
+    {
+      "page": "about.html",
+      "title": "Our Story – Nanshan Dairy",
+      "kind": "叶子页（无数组）"
+    },
+    {
+      "page": "contact.html",
+      "title": "Contact – Nanshan Dairy",
+      "kind": "叶子页（无数组）"
+    }
+  ],
+  "pages": {
+    "index.html": {
+      "h1": "Milk the way the mountains make it.",
+      "seo": {
+        "title": "Nanshan Dairy – Pure Alpine Milk Since 1956",
+        "description": "Discover Nanshan Dairy: grass-fed, single-herd milk from the Nanshan highlands. Fresh whole milk, set yogurt, cheddar & butter delivered with 24-hour cold chain.",
+        "keywords": "Nanshan Dairy, alpine milk, fresh whole milk, set yogurt, grass-fed butter, cheddar, UHT milk, high-calcium kids milk, dairy delivery"
+      },
+      "sections": [
+        {
+          "id": "hero",
+          "heading": "Milk the way the mountains make it.",
+          "body": "Hero banner introducing Nanshan Dairy’s alpine heritage and pure, single-herd milk.",
+          "cta": {
+            "text": "Explore our dairy",
+            "href": "products.html"
+          }
+        },
+        {
+          "id": "categories",
+          "heading": "Three crafts, one herd",
+          "body": "Three product categories — Fresh Dairy, Ambient Dairy, Cheese & More — all from the same grass-fed herd.",
+          "cta": {
+            "text": "View all products",
+            "href": "products.html"
+          }
+        },
+        {
+          "id": "products",
+          "heading": "This week from the pasture",
+          "body": "Showcase of six featured products with name, price, summary and image, linking to individual product pages.",
+          "cta": {
+            "text": "Shop now",
+            "href": "products.html"
+          }
+        },
+        {
+          "id": "features",
+          "heading": "Honest dairy, start to finish",
+          "body": "Four key features: one herd, 24-hour cold chain, nothing added, traceable to the cow.",
+          "cta": {
+            "text": "Learn our story",
+            "href": "about.html"
+          }
+        },
+        {
+          "id": "stats",
+          "heading": "",
+          "body": "Four statistics: founded 1956, 1,760 m altitude, 12,000+ cows, 300,000 families served weekly.",
+          "cta": {
+            "text": "",
+            "href": ""
+          }
+        },
+        {
+          "id": "testimonials",
+          "heading": "Word from the breakfast table",
+          "body": "Three customer testimonials from a home subscriber, café owner, and mother of two.",
+          "cta": {
+            "text": "",
+            "href": ""
+          }
+        },
+        {
+          "id": "cta",
+          "heading": "Taste the mountains tomorrow morning",
+          "body": "Call-to-action section encouraging visitors to order or learn more.",
+          "cta": {
+            "text": "Order now",
+            "href": "contact.html"
+          }
+        },
+        {
+          "id": "footer",
+          "heading": "",
+          "body": "Footer with brand name, navigation links, contact info, and social media.",
+          "cta": {
+            "text": "",
+            "href": ""
+          }
+        }
+      ],
+      "blocks": [
+        {
+          "id": "block-1",
+          "heading": "Milk the way the mountains make it.",
+          "purpose": "hero",
+          "bind": "static"
+        },
+        {
+          "id": "block-2",
+          "heading": "Three crafts, one herd",
+          "purpose": "分类导览",
+          "bind": "list:categories"
+        },
+        {
+          "id": "block-3",
+          "heading": "This week from the pasture",
+          "purpose": "产品展示",
+          "bind": "list:products"
+        },
+        {
+          "id": "block-4",
+          "heading": "Honest dairy, start to finish",
+          "purpose": "特性展示",
+          "bind": "list:features"
+        },
+        {
+          "id": "block-5",
+          "heading": "(无标题)",
+          "purpose": "数据统计",
+          "bind": "stats"
+        },
+        {
+          "id": "block-6",
+          "heading": "Word from the breakfast table",
+          "purpose": "评价展示",
+          "bind": "list:testimonials"
+        },
+        {
+          "id": "block-7",
+          "heading": "Taste the mountains tomorrow morning",
+          "purpose": "CTA",
+          "bind": "static"
+        },
+        {
+          "id": "block-8",
+          "heading": "(无标题)",
+          "purpose": "页脚",
+          "bind": "static"
+        }
+      ],
+      "bindings": [
+        {
+          "type": "each",
+          "collection": "categories",
+          "limit": null,
+          "selector": "#categories .cat-grid"
+        },
+        {
+          "type": "each",
+          "collection": "products",
+          "limit": null,
+          "selector": "#products .prod-grid"
+        },
+        {
+          "type": "each",
+          "collection": "features",
+          "limit": null,
+          "selector": "#features .feat-grid"
+        },
+        {
+          "type": "each",
+          "collection": "stats",
+          "limit": null,
+          "selector": "#stats .stats-grid"
+        },
+        {
+          "type": "each",
+          "collection": "testimonials",
+          "limit": null,
+          "selector": "#testimonials .quote-grid"
+        },
+        {
+          "type": "media",
+          "id": "hero",
+          "selector": "#hero .hero-art .photo"
+        },
+        {
+          "type": "text",
+          "path": "site/name",
+          "selector": ".brand-name"
+        },
+        {
+          "type": "text",
+          "path": "site/tagline",
+          "selector": "#hero h1"
+        }
+      ]
+    },
+    "products.html": {
+      "h1": "Our dairy, from pasture to pantry",
+      "seo": {
+        "title": "All Products – Nanshan Dairy",
+        "description": "Browse Nanshan Dairy’s full range: fresh whole milk, set yogurt, UHT milk, high-calcium kids milk, alpine cheddar, and grass-fed butter. Pure, traceable, alpine.",
+        "keywords": "Nanshan Dairy products, fresh whole milk, set yogurt, UHT milk, kids milk, cheddar, butter, alpine dairy"
+      },
+      "sections": [
+        {
+          "id": "category-filter",
+          "heading": "Filter by category",
+          "body": "Category filter buttons for Fresh Dairy, Ambient Dairy, Cheese & More, allowing users to narrow product grid.",
+          "cta": {
+            "text": "",
+            "href": ""
+          }
+        },
+        {
+          "id": "product-grid",
+          "heading": "All products",
+          "body": "Grid of all six products with image, name, price, summary, and link to individual product pages.",
+          "cta": {
+            "text": "",
+            "href": ""
+          }
+        },
+        {
+          "id": "footer",
+          "heading": "",
+          "body": "Footer consistent with index.html.",
+          "cta": {
+            "text": "",
+            "href": ""
+          }
+        }
+      ]
+    },
+    "about.html": {
+      "h1": "Honest dairy, start to finish",
+      "seo": {
+        "title": "About Nanshan Dairy – Our Story & Heritage",
+        "description": "Learn about Nanshan Dairy: founded in 1956 on the Nanshan highlands. One herd, 24-hour cold chain, no additives, traceable milk. Pure alpine tradition.",
+        "keywords": "about Nanshan Dairy, alpine pasture, grass-fed cows, dairy heritage, traceable milk, cold chain"
+      },
+      "sections": [
+        {
+          "id": "hero-about",
+          "heading": "Since 1956, one herd on one mountain",
+          "body": "Hero section with brand story: founding year, alpine location, commitment to single-herd purity.",
+          "cta": {
+            "text": "Explore our products",
+            "href": "products.html"
+          }
+        },
+        {
+          "id": "stats",
+          "heading": "",
+          "body": "Same four statistics as index.html, reinforcing heritage and scale.",
+          "cta": {
+            "text": "",
+            "href": ""
+          }
+        },
+        {
+          "id": "features",
+          "heading": "What makes us different",
+          "body": "Four features repeated from index.html, with expanded descriptions of each practice.",
+          "cta": {
+            "text": "",
+            "href": ""
+          }
+        },
+        {
+          "id": "testimonials",
+          "heading": "Word from the breakfast table",
+          "body": "Same three testimonials as index.html, building trust.",
+          "cta": {
+            "text": "",
+            "href": ""
+          }
+        },
+        {
+          "id": "footer",
+          "heading": "",
+          "body": "Footer consistent with index.html.",
+          "cta": {
+            "text": "",
+            "href": ""
+          }
+        }
+      ]
+    },
+    "contact.html": {
+      "h1": "Taste the mountains tomorrow morning",
+      "seo": {
+        "title": "Contact Nanshan Dairy – Order & Wholesale Inquiries",
+        "description": "Get in touch with Nanshan Dairy. Order fresh dairy for home delivery or inquire about wholesale partnerships for cafés and retailers.",
+        "keywords": "contact Nanshan Dairy, order milk, dairy delivery, wholesale dairy, café milk supplier"
+      },
+      "sections": [
+        {
+          "id": "contact-form",
+          "heading": "Send us a message",
+          "body": "Contact form for general inquiries, home delivery orders, and feedback.",
+          "cta": {
+            "text": "Send message",
+            "href": ""
+          }
+        },
+        {
+          "id": "wholesale-inquiry",
+          "heading": "Wholesale & partnership",
+          "body": "Dedicated section for cafés, restaurants, and retailers to inquire about bulk orders and partnerships.",
+          "cta": {
+            "text": "Inquire about wholesale",
+            "href": ""
+          }
+        },
+        {
+          "id": "footer",
+          "heading": "",
+          "body": "Footer consistent with index.html.",
+          "cta": {
+            "text": "",
+            "href": ""
+          }
+        }
+      ]
+    }
+  }
+}

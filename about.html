@@ -1,0 +1,408 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Story – Nanshan Dairy</title>
+    <meta name="description" content="Discover the story of Nanshan Dairy: alpine pasture, single-herd grass-fed cows, and a legacy of quality since 1956.">
+    <link rel="canonical" href="https://www.nanshandairy.com/about.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Our Story – Nanshan Dairy">
+    <meta property="og:description" content="From a high-mountain pasture in Hunan to your doorstep. Learn about our heritage, our herd, and our craft.">
+    <meta property="og:url" content="https://www.nanshandairy.com/about.html">
+    <meta property="og:image" content="https://loremflickr.com/1200/630/dairy,pasture,herd">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Young+Serif&amp;family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+    <style>
+        :root{
+            --cream:#FBF7EE;
+            --cream-deep:#F3EBDB;
+            --milk:#FFFFFF;
+            --pine:#22402E;
+            --pine-deep:#16291E;
+            --ink:#1C241D;
+            --moss:#5C7058;
+            --butter:#D9A441;
+            --line:#E4DCC9;
+            --serif:'Young Serif', 'Songti SC', serif;
+            --sans:'Schibsted Grotesk', 'PingFang SC', sans-serif;
+            --radius:18px;
+            --maxw:1180px;
+        }
+        *{margin:0;padding:0;box-sizing:border-box;}
+        html{scroll-behavior:smooth;}
+        body{
+            font-family:var(--sans);
+            background:var(--cream);
+            color:var(--ink);
+            line-height:1.6;
+            -webkit-font-smoothing:antialiased;
+        }
+        img{display:block;max-width:100%;}
+        a{color:inherit;text-decoration:none;}
+        .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px;}
+        .eyebrow{
+            display:inline-block;
+            font-size:13px;
+            font-weight:600;
+            letter-spacing:0.14em;
+            text-transform:uppercase;
+            color:var(--moss);
+            margin-bottom:16px;
+        }
+        h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-0.01em;text-wrap:balance;}
+        h1{font-size:clamp(36px,5vw,58px);line-height:1.08;color:var(--ink);}
+        h2{font-size:clamp(30px,4vw,44px);line-height:1.15;color:var(--ink);}
+        .section-head{max-width:640px;margin-bottom:56px;}
+        .section-head p{margin-top:14px;font-size:17px;color:#4C564B;text-wrap:pretty;}
+        .btn{
+            display:inline-flex;align-items:center;gap:10px;
+            font-weight:600;font-size:15px;
+            padding:13px 26px;border-radius:999px;
+            transition:transform .18s ease, box-shadow .18s ease, background .18s ease;
+            cursor:pointer;
+        }
+        .btn-primary{background:var(--pine);color:var(--cream);}
+        .btn-primary:hover{background:var(--pine-deep);transform:translateY(-1px);box-shadow:0 8px 24px rgba(34,64,46,.25);}
+        .btn-ghost{border:1.5px solid var(--pine);color:var(--pine);background:transparent;}
+        .btn-ghost:hover{background:rgba(34,64,46,.06);transform:translateY(-1px);}
+        .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease;}
+        .reveal.in{opacity:1;transform:none;}
+        @media (prefers-reduced-motion: reduce){
+            .reveal{opacity:1;transform:none;transition:none;}
+            html{scroll-behavior:auto;}
+        }
+
+        /* header */
+        header{
+            position:sticky;top:0;z-index:50;
+            background:rgba(251,247,238,.88);
+            backdrop-filter:blur(12px);
+            border-bottom:1px solid var(--line);
+        }
+        .nav{
+            display:flex;align-items:center;justify-content:space-between;
+            gap:24px;height:72px;
+        }
+        .brand{display:flex;align-items:baseline;gap:10px;}
+        .brand-name{font-family:var(--serif);font-size:22px;color:var(--pine);}
+        .brand-cn{font-size:13px;color:var(--moss);letter-spacing:0.2em;}
+        .nav-links{display:flex;align-items:center;gap:34px;list-style:none;}
+        .nav-links a{font-size:15px;font-weight:500;color:#3A453B;transition:color .15s ease;}
+        .nav-links a:hover{color:var(--pine);}
+        .nav-cta{display:flex;align-items:center;gap:14px;}
+        .nav .btn{padding:10px 22px;font-size:14px;}
+        .menu-toggle{display:none;background:none;border:none;font-size:26px;color:var(--pine);cursor:pointer;line-height:1;}
+        @media (max-width:860px){
+            .menu-toggle{display:block;}
+            .nav-links{
+                position:absolute;top:72px;left:0;right:0;
+                flex-direction:column;align-items:flex-start;gap:0;
+                background:var(--cream);border-bottom:1px solid var(--line);
+                display:none;padding:8px 24px 20px;
+            }
+            .nav-links.open{display:flex;}
+            .nav-links li{width:100%;}
+            .nav-links a{display:block;padding:12px 0;font-size:17px;}
+        }
+
+        /* crumbs */
+        .crumbs{
+            display:flex;align-items:center;gap:8px;
+            padding:20px 0 0;font-size:14px;color:var(--moss);
+        }
+        .crumbs a{color:var(--moss);text-decoration:underline;text-underline-offset:3px;}
+        .crumbs a:hover{color:var(--pine);}
+        .crumbs span{color:var(--ink);}
+
+        /* about intro */
+        #about-intro{padding:72px 0 64px;}
+        .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;}
+        .about-grid img{border-radius:var(--radius);border:1px solid var(--line);aspect-ratio:4/3;object-fit:cover;width:100%;}
+        .about-text p{font-size:17px;color:#4C564B;margin-bottom:20px;text-wrap:pretty;}
+        @media (max-width:860px){.about-grid{grid-template-columns:1fr;gap:36px;}}
+
+        /* timeline (custom) */
+        #timeline{padding:80px 0;background:var(--cream-deep);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+        .tl-wrap{position:relative;padding-left:40px;border-left:2px solid var(--pine);}
+        .tl-item{position:relative;margin-bottom:44px;padding-left:32px;}
+        .tl-item::before{content:'';position:absolute;left:-46px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--butter);border:2px solid var(--pine-deep);}
+        .tl-year{font-family:var(--serif);font-size:28px;color:var(--pine);line-height:1.2;}
+        .tl-text{font-size:16px;color:#3A453B;margin-top:6px;text-wrap:pretty;}
+        .tl-text strong{color:var(--pine);}
+
+        /* team */
+        #team{padding:96px 0;}
+        .team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+        .team-card{background:var(--milk);border:1px solid var(--line);border-radius:var(--radius);padding:28px 24px;display:flex;flex-direction:column;gap:8px;}
+        .team-card h3{font-family:var(--serif);font-size:20px;color:var(--ink);}
+        .team-card .role{font-size:14px;font-weight:600;color:var(--moss);text-transform:uppercase;letter-spacing:0.04em;}
+        .team-card p{font-size:15px;color:#4C564B;text-wrap:pretty;}
+        @media (max-width:860px){.team-grid{grid-template-columns:1fr 1fr;}}
+        @media (max-width:560px){.team-grid{grid-template-columns:1fr;}}
+
+        /* values */
+        #values{padding:80px 0;}
+        .val-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;}
+        .val-card{background:var(--milk);border:1px solid var(--line);border-radius:var(--radius);padding:32px 26px;text-align:center;}
+        .val-card h3{font-family:var(--serif);font-size:22px;color:var(--pine);margin-bottom:10px;}
+        .val-card p{font-size:15px;color:#4C564B;text-wrap:pretty;}
+        @media (max-width:860px){.val-grid{grid-template-columns:1fr;}}
+
+        /* footer */
+        footer{background:var(--pine-deep);color:#C9D4C4;padding:72px 0 36px;}
+        .foot-grid{
+            display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;
+            gap:44px 32px;padding-bottom:52px;
+            border-bottom:1px solid rgba(251,247,238,.14);
+        }
+        .foot-brand .brand-name{color:var(--cream);font-size:24px;}
+        .foot-brand p{margin-top:14px;font-size:14.5px;max-width:300px;color:#9DAD97;text-wrap:pretty;}
+        .foot-col h4{
+            font-size:13px;font-weight:700;letter-spacing:0.12em;
+            text-transform:uppercase;color:#8FA089;margin-bottom:18px;
+        }
+        .foot-col ul{list-style:none;display:flex;flex-direction:column;gap:11px;}
+        .foot-col a{font-size:14.5px;color:#C9D4C4;transition:color .15s ease;}
+        .foot-col a:hover{color:var(--cream);}
+        .foot-col li{font-size:14.5px;}
+        .foot-bottom{
+            display:flex;justify-content:space-between;align-items:center;
+            gap:16px;flex-wrap:wrap;padding-top:30px;
+            font-size:13px;color:#8FA089;
+        }
+        @media (max-width:860px){.foot-grid{grid-template-columns:1fr 1fr;}}
+        @media (max-width:560px){.foot-grid{grid-template-columns:1fr;}}
+
+        /* generic card grid for data-list (team, values etc) */
+        .grid{display:grid;gap:24px;}
+        .cols-3{grid-template-columns:repeat(3,1fr);}
+        .cols-2{grid-template-columns:repeat(2,1fr);}
+        @media (max-width:860px){.cols-3{grid-template-columns:1fr 1fr;}.cols-2{grid-template-columns:1fr;}}
+        @media (max-width:560px){.cols-3{grid-template-columns:1fr;}}
+        .card{background:var(--milk);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s ease, box-shadow .2s ease;}
+        .card:hover{transform:translateY(-4px);box-shadow:0 18px 44px rgba(28,36,29,.10);}
+        .card .media img{aspect-ratio:16/10;object-fit:cover;width:100%;display:block;}
+        .card .pad{padding:22px 24px 26px;display:flex;flex-direction:column;gap:8px;flex:1;}
+        .card .pad h3{font-family:var(--serif);font-size:20px;font-weight:400;color:var(--ink);}
+        .card .pad .price{font-family:var(--serif);font-size:18px;color:var(--pine);}
+        .card .pad p{font-size:15px;color:#4C564B;flex:1;text-wrap:pretty;}
+        .card .pad .btn-ghost{align-self:flex-start;margin-top:10px;padding:8px 18px;font-size:14px;}
+
+        /* faq (custom style) */
+        .faq-list{max-width:800px;margin:0 auto;display:flex;flex-direction:column;gap:12px;}
+        .faq-item{background:var(--milk);border:1px solid var(--line);border-radius:14px;padding:20px 24px;cursor:pointer;transition:background .15s ease;}
+        .faq-item:hover{background:var(--cream-deep);}
+        .faq-q{font-weight:600;font-size:17px;color:var(--ink);display:flex;justify-content:space-between;align-items:center;}
+        .faq-q::after{content:'+';font-size:22px;color:var(--moss);transition:transform .2s;}
+        .faq-item.open .faq-q::after{content:'−';}
+        .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease, padding .3s ease;padding-top:0;color:#3A453B;font-size:15px;line-height:1.6;}
+        .faq-item.open .faq-a{max-height:300px;padding-top:14px;}
+    </style>
+<script src="data/site-data.js"></script><style id="ftr-safe">footer{background:#0a0e1a}footer,footer a,footer p,footer li,footer span,footer h1,footer h2,footer h3,footer h4,footer small{color:#e8eef8}footer a:hover{color:#fff}</style></head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html" aria-label="Nanshan Dairy home">
+      <span class="brand-name" data-bind-text="site/name">Nanshan Dairy</span>
+      <span class="brand-cn">南山奶</span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a class="btn btn-primary" href="contact.html">Order Now</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<nav class="wrap crumbs" data-breadcrumb="">
+    <!-- runtime fills -->
+</nav>
+
+<section id="about-intro">
+    <div class="wrap">
+        <div class="about-grid">
+            <div>
+                <span class="eyebrow">Since 1956</span>
+                <h1>From one high-mountain pasture, a legacy of pure dairy</h1>
+                <div class="about-text">
+                    <p>Nanshan Dairy began in 1956 when a small group of herders settled in the Nanshan highlands of Hunan. For decades, they raised a single herd of grass-fed cows on alpine meadows, producing milk, yogurt, and cheese with a character that could only come from these mountains.</p>
+                    <p>In 2012, the third generation returned to modernise the farm while preserving its traditions. Today, we still pasture our herd on the same slopes, and our dairy travels from pasture to doorstep within 24 hours. The 1956 heritage is the soul of our brand — the year our story began.</p>
+                </div>
+            </div>
+            <img src="https://loremflickr.com/800/600/dairy,mountain,herd" alt="Nanshan alpine pasture with grazing cows" loading="lazy">
+        </div>
+    </div>
+</section>
+
+<section id="timeline">
+    <div class="wrap">
+        <div class="section-head">
+            <span class="eyebrow">Our journey</span>
+            <h2>Key milestones</h2>
+        </div>
+        <div class="tl-wrap">
+            <div class="tl-item">
+                <div class="tl-year">1956</div>
+                <div class="tl-text"><strong>Foundation.</strong> The first herders establish Nanshan Dairy on the alpine pasture. A single herd of local grass-fed cows becomes the heart of the farm.</div>
+            </div>
+            <div class="tl-item">
+                <div class="tl-year">1980s</div>
+                <div class="tl-text"><strong>Local recognition.</strong> Nanshan milk becomes a staple in Huaihua and surrounding counties. The dairy is known for its rich flavour and creamy texture.</div>
+            </div>
+            <div class="tl-item">
+                <div class="tl-year">2012</div>
+                <div class="tl-text"><strong>Third generation returns.</strong> After studying dairy science abroad, the grandchildren of the founders bring modern pasture management and sustainable practices.</div>
+            </div>
+            <div class="tl-item">
+                <div class="tl-year">2018</div>
+                <div class="tl-text"><strong>First yogurt &amp; cheese.</strong> We launch artisan yogurt and alpine cheese, made from our single-herd milk. The products quickly win awards in regional competitions.</div>
+            </div>
+            <div class="tl-item">
+                <div class="tl-year">2023</div>
+                <div class="tl-text"><strong>Direct-to-consumer.</strong> Our online shop opens, delivering fresh dairy across Hunan within 24 hours. Customers can trace every bottle back to the herd.</div>
+            </div>
+            <div class="tl-item">
+                <div class="tl-year">2025</div>
+                <div class="tl-text"><strong>B Corp certified.</strong> Nanshan Dairy becomes one of the first dairies in China to earn B Corp certification, reflecting our commitment to environmental and social responsibility.</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="team">
+    <div class="wrap">
+        <div class="section-head">
+            <span class="eyebrow">Meet the people</span>
+            <h2>Our team</h2>
+            <p>Every bottle of Nanshan dairy is the work of dedicated herders, cheesemakers, and dreamers.</p>
+        </div>
+        <div data-list="team" data-cols="cols-3">
+            <!-- runtime renders cards -->
+        </div>
+    </div>
+</section>
+
+<section id="values">
+    <div class="wrap">
+        <div class="section-head">
+            <span class="eyebrow">What we stand for</span>
+            <h2>Our values</h2>
+        </div>
+        <div class="val-grid">
+            <div class="val-card">
+                <h3>Single‑herd integrity</h3>
+                <p>All our milk comes from one grass-fed herd. No blending, no shortcuts — just pure alpine character.</p>
+            </div>
+            <div class="val-card">
+                <h3>Pasture to doorstep</h3>
+                <p>We deliver within 24 hours of milking. Freshness isn’t a promise; it’s our daily practice.</p>
+            </div>
+            <div class="val-card">
+                <h3>Heritage &amp; innovation</h3>
+                <p>Since 1956 we’ve respected tradition, but we embrace modern sustainability and animal welfare.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="faq-about" style="padding:80px 0;background:var(--cream-deep);border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+        <div class="section-head" style="margin-bottom:40px;">
+            <span class="eyebrow">Common questions</span>
+            <h2>Frequently asked questions</h2>
+        </div>
+        <div class="faq-list">
+            <div class="faq-item">
+                <div class="faq-q">What does “single-herd” mean?</div>
+                <div class="faq-a">All our milk, yogurt, and cheese come from one herd of grass-fed cows raised on our alpine pasture. This ensures consistent flavour, traceability, and high animal welfare standards.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-q">How is Nanshan Dairy connected to 1956?</div>
+                <div class="faq-a">1956 is the year our founding herders first settled in the Nanshan highlands. That legacy of alpine pasture dairying has continued uninterrupted, and we honour it as the start of our story.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-q">Do you deliver outside Hunan?</div>
+                <div class="faq-a">Currently we deliver within Hunan province within 24 hours. We are expanding to neighbouring provinces in 2025. Contact us for the latest delivery areas.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-q">Are your cows grass-fed?</div>
+                <div class="faq-a">Yes, our herd grazes on mountain pasture from spring to autumn, and is fed hay and silage from our own fields in winter. No grain or soy.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-q">What is your return policy?</div>
+                <div class="faq-a">If you receive a damaged or spoiled product, we will replace it or issue a full refund. Please contact us within 24 hours of delivery with a photo.</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <span class="brand-name">Nanshan Dairy</span>
+        <p>Alpine pasture dairy from the Nanshan highlands of Hunan — one grass-fed herd, fresh to your door since 1956.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Products</h4>
+        <ul>
+          <li><a href="products/fresh-whole-milk.html">Fresh Whole Milk</a></li>
+          <li><a href="products/pure-set-yogurt.html">Pure Set Yogurt</a></li>
+          <li><a href="products/alpine-cheddar.html">Alpine Cheddar</a></li>
+          <li><a href="products/grass-fed-butter.html">Grass-Fed Butter</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:0745-5555555">0745-5555555</a></li>
+          <li><a href="#">hello@nanshandairy.com</a></li>
+          <li>Nanshan Pasture Industrial Park, Huaihua, Hunan, China</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Nanshan Dairy 南山奶. All rights reserved.</span>
+      <span>Fresh from 1,760 m above sea level.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/app.js" defer=""></script>
+<script>
+    // mobile menu toggle
+    document.addEventListener('DOMContentLoaded', function() {
+        const toggle = document.getElementById('menuToggle');
+        const links = document.getElementById('navLinks');
+        if (toggle && links) {
+            toggle.addEventListener('click', function() {
+                links.classList.toggle('open');
+            });
+        }
+        // FAQ accordion
+        const faqItems = document.querySelectorAll('.faq-item');
+        faqItems.forEach(item => {
+            const q = item.querySelector('.faq-q');
+            q.addEventListener('click', function() {
+                item.classList.toggle('open');
+            });
+        });
+    });
+</script>
+
+</body></html>
